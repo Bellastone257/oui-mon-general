@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Oui Mon Général !">
+  <defs>
+    <path id="top" d="M 30 100 A 70 70 0 0 1 170 100"/>
+    <path id="bot" d="M 26 100 A 74 74 0 0 0 174 100"/>
+  </defs>
+  <circle cx="100" cy="100" r="96" fill="#1f3a2e"/>
+  <circle cx="100" cy="100" r="88" fill="none" stroke="#c9a15a" stroke-width="2"/>
+  <circle cx="100" cy="100" r="58" fill="none" stroke="#c9a15a" stroke-width="1"/>
+  <text font-family="'Playfair Display', Georgia, serif" font-size="17" font-weight="700" letter-spacing="3" fill="#f4ecdc">
+    <textPath href="#top" startOffset="50%" text-anchor="middle">OUI MON GÉNÉRAL !</textPath>
+  </text>
+  <text font-family="'Playfair Display', Georgia, serif" font-size="11" letter-spacing="4" fill="#c9a15a">
+    <textPath href="#bot" startOffset="50%" text-anchor="middle" dominant-baseline="hanging">BISTROT · PARIS VII</textPath>
+  </text>
+  <g fill="#c9a15a">
+    <path id="s" d="M100 62 l3.2 6.6 7.3 1 -5.3 5.1 1.3 7.2 -6.5 -3.4 -6.5 3.4 1.3 -7.2 -5.3 -5.1 7.3 -1z"/>
+    <use href="#s" transform="translate(-18 4)"/>
+    <use href="#s" transform="translate(18 4)"/>
+  </g>
+  <text x="100" y="122" text-anchor="middle" font-family="'Playfair Display', Georgia, serif" font-style="italic" font-size="34" font-weight="700" fill="#f4ecdc">OMG</text>
+  <text x="100" y="140" text-anchor="middle" font-family="Georgia, serif" font-size="9" letter-spacing="2" fill="#c9a15a">FAIT FAIM · FAIT SOIF</text>
+</svg>

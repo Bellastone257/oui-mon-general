@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Oui Mon Général ! — Bistrot, Paris 7e</title>
+  <meta name="description" content="Bistrot convivial et chaleureux au 14 rue du Général Bertrand, Paris 7e. Stéphane Reynaud, Émilie et Sébastien. Fait faim, fait soif…">
+  <meta name="theme-color" content="#1c2a66">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header class="topbar" id="topbar">
+  <a href="#accueil" class="wordmark" aria-label="Oui Mon Général !">
+    <span class="wm-o">O</span><span class="wm-lines"><span>UI MON</span><span>GÉNÉRAL!</span></span>
+  </a>
+  <div class="topbar-right">
+    <a href="#reserver" class="btn btn-sm btn-cognac top-book" data-i18n="nav.bookShort">Réserver</a>
+    <div class="lang" role="group" aria-label="Langue / Language">
+      <button type="button" data-lang="fr" aria-pressed="true">FR</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+    <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="menu-overlay">
+      <span></span><span></span><span></span>
+      <span class="sr-only" data-i18n="nav.open">Ouvrir le menu</span>
+    </button>
+  </div>
+</header>
+
+<!-- ============ OVERLAY NAV ============ -->
+<nav class="overlay" id="menu-overlay" aria-hidden="true">
+  <div class="overlay-grid">
+    <ol class="overlay-links">
+      <li><a href="#accueil"  data-i18n="nav.home">Accueil</a></li>
+      <li><a href="#histoire" data-i18n="nav.story">Notre histoire</a></li>
+      <li><a href="#carte"    data-i18n="nav.menu">La carte</a></li>
+      <li><a href="#assiettes" data-i18n="nav.plates">Les assiettes</a></li>
+      <li><a href="#reserver" data-i18n="nav.book">Réserver une table</a></li>
+      <li><a href="#infos"    data-i18n="nav.info">Horaires &amp; accès</a></li>
+      <li><a href="#contact"  data-i18n="nav.contact">Contact</a></li>
+    </ol>
+    <div class="overlay-side">
+      <img src="images/interieur.jpg" alt="" loading="lazy">
+      <p>14 rue du Général Bertrand<br>75007 Paris</p>
+      <p><a href="tel:+33147837666">01 47 83 76 66</a></p>
+      <p><a href="https://www.instagram.com/oui.mon.general/" target="_blank" rel="noopener">@oui.mon.general</a></p>
+    </div>
+  </div>
+</nav>
+
+<main>
+<!-- ============ HERO ============ -->
+<section class="hero" id="accueil">
+  <img class="hero-bg" src="images/facade.jpg" alt="La façade d'Oui Mon Général !, à l'angle de la rue du Général Bertrand, Paris 7e" fetchpriority="high">
+  <div class="hero-shade"></div>
+  <div class="hero-inner wrap">
+    <p class="eyebrow"><span class="pulse" id="hero-status-dot"></span><span id="hero-status"></span></p>
+    <h1><span>Oui Mon</span> <span>Général&nbsp;!</span></h1>
+    <div class="hero-bottom">
+      <p class="hero-lede"><span data-i18n="hero.lede">On vient pour boire, bien boire, et manger, bien manger.</span> <em class="accent">Fait faim, fait soif…</em></p>
+      <div class="hero-ctas">
+        <a href="#reserver" class="btn btn-cognac" data-i18n="hero.book">Réserver une table</a>
+        <a href="#carte" class="btn btn-glass" data-i18n="hero.menu">Voir la carte</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- marquee band -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>Fait faim</span><i>✦</i><span>Fait soif</span><i>✦</i><span>Le gras c'est le goût</span><i>✦</i><span>Tant qu'il y a de la lumière</span><i>✦</i><span>Paris VII</span><i>✦</i>
+    <span>Fait faim</span><i>✦</i><span>Fait soif</span><i>✦</i><span>Le gras c'est le goût</span><i>✦</i><span>Tant qu'il y a de la lumière</span><i>✦</i><span>Paris VII</span><i>✦</i>
+  </div>
+</div>
+
+<!-- ============ HISTOIRE ============ -->
+<section class="section story" id="histoire">
+  <div class="wrap story-grid">
+    <div class="story-text">
+      <p class="kicker" data-i18n="story.kicker">Notre histoire</p>
+      <h2 data-i18n-html="story.title">Un bistrot <em>moderne</em> et traditionnel</h2>
+      <p data-i18n="story.p1">Oui Mon Général ! est un bistrot convivial et chaleureux où l'on vient pour boire, bien boire et manger, bien manger.</p>
+      <p data-i18n="story.p2">Cet endroit, à la fois moderne et traditionnel, est habité par Stéphane Reynaud, Émilie et Sébastien, réunis autour du goût du bon produit.</p>
+      <p data-i18n="story.p3">La carte des vins fait la part belle à des grands noms comme à des petits nouveaux — la qualité comme gage de gourmandise.</p>
+      <p class="signature">Stéphane, Émilie &amp; Sébastien</p>
+    </div>
+    <div class="story-media">
+      <figure class="story-photo"><img src="images/interieur.jpg" alt="La salle : banquette en cuir cognac, bois et suspensions globe" loading="lazy"></figure>
+      <div class="story-stats">
+        <div><span class="big">3</span><span data-i18n="story.s1">passionnés réunis autour du bon produit</span></div>
+        <div><span class="big">7h30</span><span data-i18n="story.s2">la brasserie ouvre ses portes, du lundi au vendredi</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CARTE ============ -->
+<section class="section menu" id="carte">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <p class="kicker" data-i18n="menu.kicker">La carte</p>
+        <h2 data-i18n-html="menu.title">Fait faim, <em>fait soif…</em></h2>
+      </div>
+      <p class="section-lede" data-i18n="menu.lede">Carte de saison, susceptible d'évoluer au gré du marché. Prix nets, service compris.</p>
+    </div>
+    <div class="menu-tabs" role="tablist" id="menu-tabs"></div>
+    <div class="menu-panels" id="menu-panels"></div>
+  </div>
+</section>
+
+<!-- ============ ASSIETTES ============ -->
+<section class="section plates" id="assiettes">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <p class="kicker" data-i18n="plates.kicker">Les assiettes</p>
+        <h2 data-i18n-html="plates.title">Ce qui sort de <em>la cuisine</em></h2>
+      </div>
+    </div>
+    <div class="plates-grid" id="plates-grid"></div>
+  </div>
+</section>
+
+<!-- ============ RÉSERVATION ============ -->
+<section class="section book" id="reserver">
+  <div class="wrap book-wrap">
+    <div class="book-intro">
+      <p class="kicker" data-i18n="book.kicker">Réservation</p>
+      <h2 data-i18n-html="book.title">Réserver <em>une table</em></h2>
+      <p data-i18n="book.lede">Service du midi de 12h à 14h30, du soir de 19h à 22h, du lundi au vendredi. Chaque créneau ne peut être réservé qu'une seule fois.</p>
+      <p class="muted" data-i18n="book.large">Plus de 10 personnes ? Appelez-nous au</p>
+      <a class="phone-big" href="tel:+33147837666">01 47 83 76 66</a>
+    </div>
+
+    <form class="book-card" id="book-form" novalidate>
+      <ol class="steps" aria-hidden="true">
+        <li class="on" data-step-dot="1"></li><li data-step-dot="2"></li><li data-step-dot="3"></li>
+      </ol>
+
+      <fieldset data-step="1">
+        <legend data-i18n="book.s1">Combien de personnes, et quand ?</legend>
+        <label class="field-label" data-i18n="book.guests">Nombre de personnes</label>
+        <div class="guests" id="guests"></div>
+        <label class="field-label" for="date" data-i18n="book.date">Date</label>
+        <input type="date" id="date" required>
+        <p class="hint" id="date-hint"></p>
+        <button type="button" class="btn btn-navy full" id="check-btn" data-i18n="book.check">Voir les disponibilités</button>
+      </fieldset>
+
+      <fieldset data-step="2" hidden>
+        <legend data-i18n="book.s2">Choisissez votre heure</legend>
+        <p class="recap" id="recap-2"></p>
+        <h3 class="slot-title" data-i18n="book.lunch">Déjeuner</h3>
+        <div class="slots" id="slots-lunch"></div>
+        <h3 class="slot-title" data-i18n="book.dinner">Dîner</h3>
+        <div class="slots" id="slots-dinner"></div>
+        <p class="legend"><span class="dot free"></span><span data-i18n="book.free">Disponible</span><span class="dot taken"></span><span data-i18n="book.taken">Déjà réservé</span></p>
+        <div class="row-btns">
+          <button type="button" class="btn btn-line" data-back="1" data-i18n="book.back">Retour</button>
+        </div>
+      </fieldset>
+
+      <fieldset data-step="3" hidden>
+        <legend data-i18n="book.s3">Vos coordonnées</legend>
+        <p class="recap" id="recap-3"></p>
+        <label class="field-label" for="name" data-i18n="book.name">Nom</label>
+        <input id="name" autocomplete="name" required>
+        <label class="field-label" for="phone" data-i18n="book.phone">Téléphone</label>
+        <input id="phone" type="tel" autocomplete="tel" required>
+        <label class="field-label" for="email" data-i18n="book.email">E-mail</label>
+        <input id="email" type="email" autocomplete="email" required>
+        <label class="field-label" for="notes" data-i18n="book.notes">Une précision ? (allergies, terrasse…)</label>
+        <textarea id="notes" rows="2"></textarea>
+        <p class="error" id="form-error" role="alert"></p>
+        <div class="row-btns">
+          <button type="button" class="btn btn-line" data-back="2" data-i18n="book.back">Retour</button>
+          <button type="submit" class="btn btn-cognac" data-i18n="book.confirm">Confirmer la réservation</button>
+        </div>
+      </fieldset>
+
+      <div class="done" id="book-done" hidden>
+        <div class="done-badge">✓</div>
+        <h3 data-i18n="book.doneTitle">C'est noté, mon Général !</h3>
+        <p id="done-text"></p>
+        <button type="button" class="btn btn-line" id="book-again" data-i18n="book.again">Nouvelle réservation</button>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- ============ INFOS ============ -->
+<section class="section infos" id="infos">
+  <div class="wrap infos-grid">
+    <div>
+      <p class="kicker" data-i18n="info.kicker">Horaires &amp; accès</p>
+      <h2 data-i18n-html="info.title">Passez <em>nous voir</em></h2>
+      <div class="today" id="today-status"></div>
+      <table class="hours">
+        <tr><th data-i18n="info.restaurant">Restaurant</th><td>12h – 14h30 · 19h – 22h</td></tr>
+        <tr><th data-i18n="info.brasserie">Brasserie</th><td data-i18n="info.brasserieHours">de 7h30 à 23h</td></tr>
+        <tr><th data-i18n="info.days">Jours</th><td data-i18n="info.daysVal">Du lundi au vendredi</td></tr>
+        <tr class="closed"><th data-i18n="info.weekend">Week-end</th><td data-i18n="info.closed">Fermé</td></tr>
+      </table>
+      <ul class="services">
+        <li><span aria-hidden="true">☀</span> <span data-i18n="info.terrace">Terrasse</span></li>
+        <li><span aria-hidden="true">⌁</span> Wi-Fi</li>
+      </ul>
+      <address>14 rue du Général Bertrand<br>75007 Paris</address>
+      <div class="info-links">
+        <a class="btn btn-navy" target="_blank" rel="noopener" href="https://www.google.com/maps/place//data=!4m2!3m1!1s0x47e6712fa71c3543:0xbe734658767b96f4" data-i18n="info.directions">Itinéraire</a>
+        <a class="btn btn-trip" target="_blank" rel="noopener" href="https://www.tripadvisor.fr/Restaurant_Review-g187147-d18453198-Reviews-Oui_Mon_General-Paris_Ile_de_France.html">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="7" cy="13" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17" cy="13" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="7" cy="13" r="1.4" fill="currentColor"/><circle cx="17" cy="13" r="1.4" fill="currentColor"/><path d="M3 8h18M12 8l-2-2h4z" stroke="currentColor" stroke-width="2" fill="none"/></svg>
+          <span data-i18n="info.trip">Retrouvez-nous sur Tripadvisor</span>
+        </a>
+      </div>
+    </div>
+    <div class="map">
+      <iframe title="Oui Mon Général ! — 14 rue du Général Bertrand, Paris" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+        src="https://maps.google.com/maps?q=Oui%20Mon%20G%C3%A9n%C3%A9ral%2C%2014%20Rue%20du%20G%C3%A9n%C3%A9ral%20Bertrand%2C%2075007%20Paris&z=16&output=embed"></iframe>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="section contact" id="contact">
+  <div class="wrap">
+    <p class="kicker" data-i18n="contact.kicker">Contact</p>
+    <h2 data-i18n-html="contact.title">Un mot, une table, <em>une question ?</em></h2>
+    <div class="contact-grid">
+      <a class="contact-card" href="tel:+33147837666">
+        <span class="c-label" data-i18n="contact.phone">Téléphone</span>
+        <span class="c-value">01 47 83 76 66</span><span class="c-arrow">↗</span>
+      </a>
+      <a class="contact-card" id="email-link" href="mailto:bonjour@oui-mon-general.fr">
+        <span class="c-label">E-mail</span>
+        <span class="c-value" id="email-text">bonjour@oui-mon-general.fr</span><span class="c-arrow">↗</span>
+      </a>
+      <a class="contact-card" href="https://www.instagram.com/oui.mon.general/" target="_blank" rel="noopener">
+        <span class="c-label">Instagram</span>
+        <span class="c-value">@oui.mon.general</span><span class="c-arrow">↗</span>
+      </a>
+      <a class="contact-card" href="https://www.tripadvisor.fr/Restaurant_Review-g187147-d18453198-Reviews-Oui_Mon_General-Paris_Ile_de_France.html" target="_blank" rel="noopener">
+        <span class="c-label">Tripadvisor</span>
+        <span class="c-value" data-i18n="contact.reviews">Lire les avis</span><span class="c-arrow">↗</span>
+      </a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-grid">
+    <a href="#accueil" class="wordmark wordmark-lg" aria-label="Oui Mon Général !">
+      <span class="wm-o">O</span><span class="wm-lines"><span>UI MON</span><span>GÉNÉRAL!</span></span>
+    </a>
+    <div>
+      <p>14 rue du Général Bertrand, 75007 Paris · 01 47 83 76 66</p>
+      <p class="muted" data-i18n="footer.abuse">L'abus d'alcool est dangereux pour la santé, à consommer avec modération.</p>
+      <p class="muted">© <span id="year"></span> Oui Mon Général !</p>
+    </div>
+  </div>
+</footer>
+
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
