@@ -9,12 +9,14 @@
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600;700&family=Instrument+Serif:ital@0;1&family=Caveat:wght@500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
+
 <!-- ============ HEADER ============ -->
+<div class="progress" id="progress" aria-hidden="true"></div>
 <header class="topbar" id="topbar">
   <a href="#accueil" class="wordmark" aria-label="Oui Mon Général !">
     <span class="wm-o">O</span><span class="wm-lines"><span>UI MON</span><span>GÉNÉRAL!</span></span>
@@ -39,6 +41,7 @@
       <li><a href="#accueil"  data-i18n="nav.home">Accueil</a></li>
       <li><a href="#histoire" data-i18n="nav.story">Notre histoire</a></li>
       <li><a href="#carte"    data-i18n="nav.menu">La carte</a></li>
+      <li><a href="#ardoise" data-i18n="pv.navArdoise">L'ardoise</a></li>
       <li><a href="#assiettes" data-i18n="nav.plates">Les assiettes</a></li>
       <li><a href="#reserver" data-i18n="nav.book">Réserver une table</a></li>
       <li><a href="#infos"    data-i18n="nav.info">Horaires &amp; accès</a></li>
@@ -102,8 +105,7 @@
 
 <!-- ============ CARTE ============ -->
 <section class="section menu" id="carte">
-  <div class="wrap">
-    <div class="section-head">
+  <div class="wrap"><div class="section-head">
       <div>
         <p class="kicker" data-i18n="menu.kicker">La carte</p>
         <h2 data-i18n-html="menu.title">Fait faim, <em>fait soif…</em></h2>
@@ -115,16 +117,50 @@
   </div>
 </section>
 
+<!-- ============ NEW: ARDOISE ============ -->
+<section class="ardoise" id="ardoise">
+  <div class="wrap"><div class="board">
+      <h2 data-i18n="pv.ardoiseTitle">Ce midi à l'ardoise</h2>
+      <ul class="chalk">
+        <li>Œufs mayo bio en mode Général</li>
+        <li>Cassoulet Co-Nard pour ne plus avoir faim</li>
+        <li>Baba au rhum — pour 2, c'est bien</li>
+      </ul>
+      <p class="chalk" data-i18n="pv.ardoiseAsk">Le reste ? Demandez à kikivoussert.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ NEW: DÈS 7H30 ============ -->
+<section class="section morning" id="matin">
+  <div class="wrap"><p class="kicker" data-i18n="pv.mKicker">La brasserie</p>
+    <h2 data-i18n-html="pv.mTitle">De 7h30 <em>à 23h</em></h2>
+    <div class="morning-grid">
+      <div><time>7h30</time><span data-i18n="pv.m1">La brasserie ouvre. Terrasse et Wi-Fi.</span></div>
+      <div><time>12h – 14h30</time><span data-i18n="pv.m2">Le restaurant : la carte et l'ardoise du jour.</span></div>
+      <div><time>19h – 22h</time><span data-i18n="pv.m3">Le dîner. La brasserie reste ouverte jusqu'à 23h.</span></div>
+    </div>
+  </div>
+</section>
+
 <!-- ============ ASSIETTES ============ -->
 <section class="section plates" id="assiettes">
-  <div class="wrap">
-    <div class="section-head">
+  <div class="wrap"><div class="section-head">
       <div>
         <p class="kicker" data-i18n="plates.kicker">Les assiettes</p>
         <h2 data-i18n-html="plates.title">Ce qui sort de <em>la cuisine</em></h2>
       </div>
     </div>
     <div class="plates-grid" id="plates-grid"></div>
+  </div>
+</section>
+
+<!-- ============ NEW: AVIS ============ -->
+<section class="section reviews" id="avis">
+  <div class="wrap"><p class="kicker" style="justify-content:center" data-i18n="pv.rKicker">Ils en parlent</p>
+    <h2 data-i18n-html="pv.rTitle">Ce qu'en disent <em>les clients</em></h2>
+    <p class="section-lede" style="margin:1.4rem auto" data-i18n="pv.rSlot">Leurs mots valent mieux que les nôtres : retrouvez les avis de nos clients sur Tripadvisor.</p>
+    <a class="btn btn-trip" target="_blank" rel="noopener" href="https://www.tripadvisor.fr/Restaurant_Review-g187147-d18453198-Reviews-Oui_Mon_General-Paris_Ile_de_France.html" data-i18n="contact.reviews">Lire les avis</a>
   </div>
 </section>
 
@@ -255,6 +291,22 @@
 </section>
 </main>
 
+<button type="button" class="bill-fab" id="bill-fab" hidden></button>
+<aside class="bill" id="bill" aria-hidden="true" aria-labelledby="bill-title">
+  <div class="ticket">
+    <button type="button" class="bill-x" id="bill-close">×</button>
+    <p class="t-brand">OUI MON GÉNÉRAL !</p>
+    <p class="t-addr">14 rue du Général Bertrand · 75007 Paris</p>
+    <p class="t-date" id="bill-date"></p>
+    <h3 id="bill-title">L'addition</h3>
+    <ul id="bill-list"></ul>
+    <p class="t-total" id="bill-total"></p>
+    <p class="t-note" id="bill-note"></p>
+    <div class="t-btns"><button type="button" class="btn btn-line btn-sm" id="bill-clear"></button><a href="#reserver" class="btn btn-cognac btn-sm" id="bill-book"></a></div>
+    <p class="t-thanks">Merci · À bientôt</p>
+  </div>
+</aside>
+
 <footer class="footer">
   <div class="wrap footer-grid">
     <a href="#accueil" class="wordmark wordmark-lg" aria-label="Oui Mon Général !">
@@ -270,5 +322,6 @@
 
 <script src="js/data.js"></script>
 <script src="js/main.js"></script>
+<script src="js/extra.js"></script>
 </body>
 </html>

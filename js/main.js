@@ -59,6 +59,7 @@
       cat.items.forEach(it => {
         const li = document.createElement("li");
         if (it.star) li.className = "star";
+        if (it.price != null) li.dataset.fr = it.fr;
         li.innerHTML = `<span class="dish">${it[lang]}${it.note ? `<small>${it.note[lang]}</small>` : ""}</span>
           <span class="leader" aria-hidden="true"></span>
           <span class="price">${it.price == null ? t("menu.onRequest") : euro(it.price)}</span>`;
@@ -79,9 +80,9 @@
     }
     let herbs = "";
     for (let i = 0; i < 9; i++) herbs += `<circle cx="${(70 + r(60)).toFixed(1)}" cy="${(70 + r(60)).toFixed(1)}" r="${(1.5 + r(2.5)).toFixed(1)}" fill="#3f6b2e"/>`;
-    return `<svg viewBox="0 0 200 200" aria-hidden="true"><rect width="200" height="200" fill="#e7ddcb"/>
+    return `<svg viewBox="0 0 200 200" aria-hidden="true"><rect width="200" height="200" fill="#dcd8cb"/>
       <circle cx="104" cy="106" r="86" fill="#000" opacity=".12"/>
-      <circle cx="100" cy="100" r="86" fill="#fbf8f1"/><circle cx="100" cy="100" r="86" fill="none" stroke="#1c2a66" stroke-width="3"/>
+      <circle cx="100" cy="100" r="86" fill="#fbf8f1"/><circle cx="100" cy="100" r="86" fill="none" stroke="#13265f" stroke-width="3"/>
       <circle cx="100" cy="100" r="62" fill="#f4efe4"/>${blobs}${herbs}</svg>`;
   }
   function renderPlates() {
@@ -90,10 +91,10 @@
     PLATES.forEach((p, i) => {
       const fig = document.createElement("figure");
       fig.className = "plate";
-      fig.innerHTML = `<div class="plate-img">${plateSVG(p.colors, i * 7919 + 17)}</div><figcaption>${p[lang]}</figcaption>`;
+      fig.innerHTML = `<span class="photo-due">${t("pv.photoDue")}</span><div class="plate-img">${plateSVG(p.colors, i * 7919 + 17)}</div><figcaption>${p[lang]}</figcaption>`;
       const img = new Image();
       img.alt = p[lang]; img.loading = "lazy";
-      img.onload = () => { const box = $(".plate-img", fig); box.innerHTML = ""; box.appendChild(img); };
+      img.onload = () => { const box = $(".plate-img", fig); box.innerHTML = ""; box.appendChild(img); const tag = $(".photo-due", fig); if (tag) tag.remove(); };
       img.src = `images/${p.img}.jpg`;
       g.appendChild(fig);
     });
@@ -109,8 +110,7 @@
     const el = $("#today-status");
     el.className = "today " + (open ? "is-open" : "is-closed");
     el.textContent = (open ? t("info.openNow") : t("info.closedNow")) + (kitchen ? " " + t("info.kitchenOpen") : "");
-    $("#hero-status").textContent = t(open ? "hero.open" : "hero.closed");
-    $("#hero-status-dot").classList.toggle("closed", !open);
+
   }
   setInterval(updateToday, 60000);
 

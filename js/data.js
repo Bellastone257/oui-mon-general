@@ -24,7 +24,7 @@ window.OMG_I18N = {
 
     "hero.eyebrow": "Bistrot · Brasserie · Cave — Paris 7e",
     "hero.lede": "On vient pour boire, bien boire, et manger, bien manger.",
-    "hero.book": "Réserver une table", "hero.menu": "Voir la carte",
+    "hero.book": "On vous garde une table ?", "hero.menu": "Fait faim ? La carte",
 
     "story.kicker": "Notre histoire",
     "story.title": "Un bistrot <em>moderne</em> et traditionnel",
@@ -36,14 +36,14 @@ window.OMG_I18N = {
     "story.s3": "grands noms et petits nouveaux à la carte des vins",
 
     "menu.kicker": "La carte", "menu.title": "Fait faim, <em>fait soif…</em>",
-    "menu.lede": "Carte de saison, susceptible d'évoluer au gré du marché. Prix nets, service compris.",
+    "menu.lede": "La carte bouge avec le marché. Une question ? Demandez à kikivoussert. Prix nets, service compris.",
     "menu.onRequest": "Prix sur demande",
 
     "plates.kicker": "Les assiettes", "plates.title": "Ce qui sort de <em>la cuisine</em>",
 
     "book.kicker": "Réservation", "book.title": "Réserver <em>une table</em>",
     "book.lede": "Service du midi de 12h à 14h30, du soir de 19h à 22h, du lundi au vendredi. Chaque créneau ne peut être réservé qu'une seule fois.",
-    "book.large": "Plus de 10 personnes ? Appelez-nous au",
+    "book.large": "Plus de 10 ? On s'organise au téléphone :",
     "book.s1": "Combien de personnes, et quand ?", "book.guests": "Nombre de personnes",
     "book.date": "Date", "book.check": "Voir les disponibilités",
     "book.s2": "Choisissez votre heure", "book.lunch": "Déjeuner", "book.dinner": "Dîner",
@@ -71,7 +71,7 @@ window.OMG_I18N = {
     "info.openNow": "Ouvert en ce moment", "info.closedNow": "Fermé en ce moment",
     "info.kitchenOpen": "· la cuisine est ouverte",
 
-    "contact.kicker": "Contact", "contact.title": "Un mot, une table, <em>une question ?</em>",
+    "contact.kicker": "Contact", "contact.title": "Un mot, une table, <em>une soif ?</em>",
     "contact.phone": "Téléphone", "contact.reviews": "Lire les avis",
     "footer.abuse": "L'abus d'alcool est dangereux pour la santé, à consommer avec modération."
   },
@@ -84,7 +84,7 @@ window.OMG_I18N = {
 
     "hero.eyebrow": "Bistro · Brasserie · Wine — Paris 7th",
     "hero.lede": "Come to drink — drink well — and eat — eat well.",
-    "hero.book": "Book a table", "hero.menu": "See the menu",
+    "hero.book": "Shall we save you a table?", "hero.menu": "Hungry? The menu",
 
     "story.kicker": "Our story",
     "story.title": "A bistro both <em>modern</em> and traditional",
@@ -96,7 +96,7 @@ window.OMG_I18N = {
     "story.s3": "big names and newcomers on the wine list",
 
     "menu.kicker": "The menu", "menu.title": "Hungry? <em>Thirsty?</em>",
-    "menu.lede": "Seasonal menu that changes with the market. Prices include service.",
+    "menu.lede": "The menu moves with the market. Any question? Ask whoever's serving you. Prices include service.",
     "menu.onRequest": "Price on request",
 
     "plates.kicker": "The plates", "plates.title": "Fresh from <em>the kitchen</em>",
@@ -241,3 +241,24 @@ window.OMG_PLATES = [
   { img: "baba-rhum",      fr: "Baba au rhum", en: "Rum baba", colors: ["#c9822f", "#fff6e3", "#8a4b17"] },
   { img: "profiterole",    fr: "Profiterole au chocolat Valrhona", en: "Valrhona chocolate profiterole", colors: ["#e8c28c", "#3b1f14", "#fff6e6"] }
 ];
+
+Object.assign(OMG_I18N.fr, {
+  "pv.navArdoise": "L'ardoise",
+  "pv.ardoiseTitle": "Ce midi à l'ardoise", "pv.ardoiseAsk": "Le reste ? Demandez à kikivoussert.",
+  "pv.ardoiseNote": "Exemple avec des plats de leur carte — l'équipe changerait l'ardoise chaque jour en 30 secondes.",
+  "pv.mKicker": "La brasserie", "pv.mTitle": "De 7h30 <em>à 23h</em>",
+  "pv.m1": "La brasserie ouvre. Terrasse et Wi-Fi.", "pv.m2": "Le restaurant : la carte et l'ardoise du jour.", "pv.m3": "Le dîner. La brasserie reste ouverte jusqu'à 23h.",
+  "pv.rKicker": "Ils en parlent", "pv.rTitle": "Ce qu'en disent <em>les clients</em>",
+  "pv.rSlot": "Leurs mots valent mieux que les nôtres : retrouvez les avis de nos clients sur Tripadvisor.",
+  "pv.photoDue": "Photo du restaurant à venir"
+});
+Object.assign(OMG_I18N.en, {
+  "pv.navArdoise": "The chalkboard",
+  "pv.ardoiseTitle": "On the board today", "pv.ardoiseAsk": "Anything else? Ask whoever's serving you.",
+  "pv.ardoiseNote": "Example using dishes from their menu — the team would change the board daily in 30 seconds.",
+  "pv.mKicker": "The brasserie", "pv.mTitle": "From 7:30am <em>to 11pm</em>",
+  "pv.m1": "The brasserie opens. Terrace and Wi-Fi.", "pv.m2": "The restaurant: the menu and today's board.", "pv.m3": "Dinner. The brasserie stays open until 11pm.",
+  "pv.rKicker": "Word of mouth", "pv.rTitle": "What guests <em>say</em>",
+  "pv.rSlot": "Their words beat ours: read what our guests say on Tripadvisor.",
+  "pv.photoDue": "Restaurant photo to come"
+});
