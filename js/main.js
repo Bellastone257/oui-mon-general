@@ -6,7 +6,7 @@
 
   /* ---------------- language ---------------- */
   let lang = "fr";
-  try { lang = localStorage.getItem("omg-lang") || (navigator.language || "fr").slice(0, 2); } catch (e) {}
+  try { lang = localStorage.getItem("omg-lang") || "fr"; } catch (e) {} // French is the original: English only if the visitor chose it
   if (!I18N[lang]) lang = "fr";
   const t = (k, vars) => {
     let s = (I18N[lang] && I18N[lang][k]) || I18N.fr[k] || k;

@@ -111,7 +111,7 @@ window.OMG_I18N = {
     "book.s3": "Your details", "book.name": "Name", "book.phone": "Phone", "book.email": "E-mail",
     "book.notes": "Anything we should know? (allergies, terrace…)",
     "book.confirm": "Confirm booking",
-    "book.doneTitle": "Yes sir, it's booked!", "book.again": "New booking",
+    "book.doneTitle": "Booked, mon Général!", "book.again": "New booking",
     "book.pickDate": "Please choose a date.",
     "book.weekend": "We're closed at weekends — please pick a day from Monday to Friday.",
     "book.past": "This date has already passed.",
